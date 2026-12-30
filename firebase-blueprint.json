@@ -1,0 +1,139 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "Private UNIVO account record isolating PII such as email and account preferences.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID owning this account record."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Primary email address linked to the UNIVO account."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Private account display name (1-80 characters)."
+        },
+        "photoUrl": {
+          "type": "string",
+          "format": "uri",
+          "description": "Optional avatar URL (max 500 characters)."
+        },
+        "provider": {
+          "type": "string",
+          "enum": ["google", "password"],
+          "description": "Authentication provider identifier."
+        },
+        "accountStatus": {
+          "type": "string",
+          "enum": ["active", "deactivated"],
+          "description": "Account lifecycle status controlled by the owner."
+        },
+        "themeMode": {
+          "type": "string",
+          "enum": ["SYSTEM", "LIGHT", "DARK"],
+          "description": "Optional preferred UI theme mode."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable account creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last account update timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "email", "displayName", "provider", "accountStatus", "createdAt", "updatedAt"]
+    },
+    "PublicProfile": {
+      "title": "PublicProfile",
+      "description": "PII-free public social profile card visible according to user visibility settings.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID owning this public profile."
+        },
+        "username": {
+          "type": "string",
+          "description": "Unique handle (3-30 alphanumeric, dot, underscore, or hyphen characters)."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Public display name (1-80 characters)."
+        },
+        "bio": {
+          "type": "string",
+          "description": "Optional short profile biography (max 300 characters)."
+        },
+        "avatarUrl": {
+          "type": "string",
+          "format": "uri",
+          "description": "Optional profile avatar URL (max 500 characters)."
+        },
+        "coverUrl": {
+          "type": "string",
+          "format": "uri",
+          "description": "Optional profile cover banner URL (max 500 characters)."
+        },
+        "websiteUrl": {
+          "type": "string",
+          "format": "uri",
+          "description": "Optional external website URL (max 250 characters)."
+        },
+        "location": {
+          "type": "string",
+          "description": "Optional general location label (max 80 characters)."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["public", "friends"],
+          "description": "Profile visibility level."
+        },
+        "followersCount": {
+          "type": "integer",
+          "description": "Server-managed follower counter initialized to 0."
+        },
+        "followingCount": {
+          "type": "integer",
+          "description": "Server-managed following counter initialized to 0."
+        },
+        "postsCount": {
+          "type": "integer",
+          "description": "Server-managed posts counter initialized to 0."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable profile creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last profile update timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "username", "displayName", "visibility", "followersCount", "followingCount", "postsCount", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserAccount"
+      },
+      "description": "Private owner-only account documents containing PII."
+    },
+    "/profiles/{userId}": {
+      "schema": {
+        "$ref": "#/entities/PublicProfile"
+      },
+      "description": "Publicly discoverable UNIVO social profiles isolated from private account PII."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "UNIVO",
+  "description": "Everything. Everyone. Everywhere. The unified digital super app foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

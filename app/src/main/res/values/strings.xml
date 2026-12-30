@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">UNIVO</string>
+    <string name="app_version">3.0</string>
+    <string name="app_tagline">Everything. Everyone. Everywhere.</string>
+    <string name="brand_logo_cd">UNIVO 3.0 Logo</string>
+    <string name="brand_mark_cd">UNIVO Emblem</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_reels">Reels</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_universe">Universe</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_messenger">Messenger</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_back">Navigate back</string>
+    <string name="nav_close">Close</string>
+
+    <!-- Home -->
+    <string name="home_badge">PHASE 1 · FOUNDATION</string>
+    <string name="home_hero_title">One Universe.\nInfinite Possibilities.</string>
+    <string name="home_hero_subtitle">Social, media, AI, commerce, learning, cloud, and business unified under a single UNIVO account.</string>
+    <string name="home_cta_signin">Sign In / Join</string>
+    <string name="home_cta_explore">Explore Universe</string>
+    <string name="home_section_pillars">Core Ecosystem Pillars</string>
+    <string name="home_section_see_all">See all 17</string>
+    <string name="home_section_appearance">Theme Engine</string>
+    <string name="home_section_feed">Social Feed Status</string>
+    <string name="home_feed_empty_title">Ready for Phase 2 Live Feed</string>
+    <string name="home_feed_empty_body">Posts, stories, reactions, and personalized feeds connect once Firebase Authentication and Cloud Firestore are configured.</string>
+    <string name="home_section_roadmap">Architecture Roadmap</string>
+    <string name="home_design_system_cta">Open Component Library</string>
+
+    <!-- Theme -->
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- Universe -->
+    <string name="universe_title">UNIVO Universe</string>
+    <string name="universe_subtitle">17 integrated services designed under one unified account architecture.</string>
+    <string name="universe_search_hint">Search services or capabilities…</string>
+    <string name="universe_cat_all">All</string>
+    <string name="universe_cat_social">Social &amp; Media</string>
+    <string name="universe_cat_ai">AI &amp; Work</string>
+    <string name="universe_cat_commerce">Commerce</string>
+    <string name="universe_cat_platform">Platform</string>
+    <string name="universe_empty_title">No matching services</string>
+    <string name="universe_empty_body">Try clearing your search or switching category filters.</string>
+    <string name="universe_detail_features">Planned Capabilities</string>
+    <string name="universe_detail_requirements">Required Integrations</string>
+    <string name="universe_detail_status_note">This module is architected in the Phase 1 foundation. Live backend operations will be activated in its dedicated implementation phase without simulated success states.</string>
+
+    <!-- Reels -->
+    <string name="reels_title">Reels Stage</string>
+    <string name="reels_badge">PHASE 4 · MEDIA PIPELINE</string>
+    <string name="reels_empty_title">Vertical Video Engine Ready</string>
+    <string name="reels_empty_body">Full-screen vertical playback, uploads, reactions, and creator follows activate once cloud video storage and streaming infrastructure are connected.</string>
+    <string name="reels_cta_roadmap">View Requirements</string>
+
+    <!-- Create -->
+    <string name="create_title">Create in UNIVO</string>
+    <string name="create_subtitle">Choose what you want to publish once your UNIVO account and backend services are connected.</string>
+    <string name="create_notice">No fake uploads: connecting Firebase Auth &amp; Storage unlocks real publishing.</string>
+
+    <!-- Profile -->
+    <string name="profile_guest_title">UNIVO Unified Account</string>
+    <string name="profile_guest_subtitle">Sign in or register to unlock Social, Messenger, Cloud, Learning, Creator Studio, and Business under one identity.</string>
+    <string name="profile_btn_signin">Sign In</string>
+    <string name="profile_btn_register">Create Account</string>
+    <string name="profile_status_unauthenticated">Not signed in · Backend pending</string>
+    <string name="profile_quick_actions">Workspace &amp; Controls</string>
+
+    <!-- Auth -->
+    <string name="auth_title_signin">Welcome back</string>
+    <string name="auth_subtitle_signin">Access your entire UNIVO 3.0 ecosystem with one account.</string>
+    <string name="auth_title_signup">Join UNIVO 3.0</string>
+    <string name="auth_subtitle_signup">Create your unified digital identity. Everything starts here.</string>
+    <string name="auth_title_recovery">Recover Account</string>
+    <string name="auth_subtitle_recovery">Enter your email address to check recovery options once Firebase Auth is enabled.</string>
+    <string name="auth_tab_signin">Sign In</string>
+    <string name="auth_tab_signup">Create Account</string>
+    <string name="auth_field_name">Full name</string>
+    <string name="auth_field_email">Email address</string>
+    <string name="auth_field_password">Password</string>
+    <string name="auth_field_confirm_password">Confirm password</string>
+    <string name="auth_toggle_password">Toggle password visibility</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_terms_label">I acknowledge the UNIVO privacy &amp; security framework</string>
+    <string name="auth_btn_signin">Sign In</string>
+    <string name="auth_btn_signup">Create Account</string>
+    <string name="auth_btn_recovery">Request Recovery Link</string>
+    <string name="auth_or_continue">or continue with</string>
+    <string name="auth_btn_google">Continue with Google</string>
+    <string name="auth_backend_banner_title">Backend Configuration Required</string>
+    <string name="auth_backend_banner_body">Authentication UI and validation are active, but Firebase Auth is not connected yet. Submissions never simulate login success.</string>
+    <string name="auth_error_name_required">Please enter your full name (at least 2 characters).</string>
+    <string name="auth_error_email_invalid">Please enter a valid email address.</string>
+    <string name="auth_error_password_short">Password must be at least 8 characters.</string>
+    <string name="auth_error_password_mismatch">Passwords do not match.</string>
+    <string name="auth_error_terms">Please acknowledge the privacy &amp; security framework.</string>
+    <string name="auth_backend_error_title">Firebase Authentication Not Configured</string>
+    <string name="auth_backend_error_message">Your input passed local validation, but no real sign-in or registration request was executed because Firebase Auth is not provisioned for this Phase 1 build. Complete Phase 2 Firebase setup (Google Sign-In / Auth + Firestore security rules) to enable real accounts.</string>
+    <string name="auth_recovery_error_message">Your email format is valid, but account recovery emails require Firebase Authentication to be provisioned in Phase 2.</string>
+    <string name="auth_google_error_message">Google Sign-In via Jetpack Credential Manager requires Firebase Auth provisioning and an OAuth client configuration in Phase 2.</string>
+    <string name="auth_dialog_ack">Understood</string>
+    <string name="auth_back_to_signin">Back to Sign In</string>
+
+    <!-- Utility Screens -->
+    <string name="search_title">Universal Search</string>
+    <string name="search_hint">Search UNIVO services, phases, features…</string>
+    <string name="search_notice">Currently indexing local Phase 1 service modules. People, posts, videos, products, and courses join in Phases 2–7.</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty_title">No Live Notifications</string>
+    <string name="notifications_empty_body">Real-time alerts require Firebase Cloud Messaging and an authenticated UNIVO account.</string>
+    <string name="messenger_title">UNIVO Messenger</string>
+    <string name="messenger_empty_title">Encrypted Messaging Pending</string>
+    <string name="messenger_empty_body">1:1 chats, group rooms, voice/video calls, and read receipts require Phase 3 Firestore messaging and WebRTC setup.</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_integrations">External Integrations &amp; Credentials</string>
+    <string name="settings_section_design">Design System</string>
+    <string name="settings_section_roadmap">Development Phases</string>
+    <string name="settings_section_about">About UNIVO 3.0</string>
+    <string name="design_system_title">Component Library</string>
+</resources>
